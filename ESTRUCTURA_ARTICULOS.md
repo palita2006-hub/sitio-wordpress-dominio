@@ -1,59 +1,101 @@
-# ESTRUCTURA ARTICULOS
+# Estructura de 50 Artículos sobre Dominios Web
 
-## 1. Introducción a los dominios
-### 1.1 ¿Qué es un dominio?
-### 1.2 Historia de los dominios
+## 📋 Distribución por Categorías
 
-## 2. Tipos de dominios
-### 2.1 Dominios genéricos (gTLD)
-### 2.2 Dominios de nivel superior (ccTLD)
+### CATEGORÍA 1: FUNDAMENTOS DE DOMINIOS (10 artículos)
+1. ¿Qué es un Dominio Web?
+2. Historia y Evolución de los Dominios
+3. Diferencias entre Dominio y Hosting
+4. Estructura de un Dominio Web
+5. Extensiones de Dominio (.com, .es, .org, etc.)
+6. Cómo Funciona el Sistema DNS
+7. Registradores de Dominios Confiables
+8. Precio de Dominios: ¿Cuánto Cuesta Realmente?
+9. Dominios Gratuitos: ¿Son Realmente Gratis?
+10. Mitos y Verdades sobre Dominios Web
 
-## 3. Registro de dominios
-### 3.1 Proceso de registro
-### 3.2 Mejores prácticas para registrar un dominio
+### CATEGORÍA 2: ELECCIÓN Y COMPRA (10 artículos)
+11. Cómo Elegir el Mejor Dominio para tu Negocio
+12. Criterios para Seleccionar una Extensión de Dominio
+13. Búsqueda de Dominios Disponibles: Guía Práctica
+14. Compra Segura de Dominios: Paso a Paso
+15. Renovación y Transferencia de Dominios
+16. Dominios Premium: ¿Vale la Pena?
+17. Protección de Privacidad en Dominios (WHOIS)
+18. Dominios con Palabras Clave para SEO
+19. Evitar Errores Comunes al Comprar Dominios
+20. Dominios Internacionales: IDN y Caracteres Especiales
 
-## 4. Transferencias de dominios
-### 4.1 ¿Cómo transferir un dominio?
-### 4.2 Qué considerar antes de transferir
+### CATEGORÍA 3: TÉCNICA Y ADMINISTRACIÓN (10 artículos)
+21. Cómo Cambiar los Servidores DNS de tu Dominio
+22. Registros DNS: A, MX, CNAME, TXT Explicados
+23. Apuntadores de Dominio: Guía Completa
+24. Subdominio vs Dominio: Diferencias y Usos
+25. Redirecciones de Dominio: Métodos Efectivos
+26. DNSSEC: Seguridad en Dominios
+27. Certificados SSL en Dominios
+28. Dominios con Múltiples Idiomas (Internacionalización)
+29. Troubleshooting: Problemas Comunes con Dominios
+30. Dominios y SEO: Optimización Técnica
 
-## 5. Precio de dominios
-### 5.1 Análisis de precios por tipo de dominio
-### 5.2 Consejos para ahorrar en el registro
+### CATEGORÍA 4: ESTRATEGIA Y BRANDING (10 artículos)
+31. Importancia del Dominio en tu Marca Personal
+32. Dominios para E-commerce: Recomendaciones
+33. Dominios para Blogs: Buenas Prácticas
+34. Portfolio Online: Elegir el Dominio Perfecto
+35. Dominios para Startups: Estrategia Digital
+36. Reputación Online y tu Dominio
+37. Dominios Defensivos: Protege tu Marca
+38. Cambio de Dominio sin Perder SEO
+39. Dominios Corporativos: Estándares Empresariales
+40. Autoridad de Dominio y Ranking en Buscadores
 
-## 6. Hosting y dominio
-### 6.1 ¿Qué es el hosting?
-### 6.2 Relación entre dominios y hosting
+### CATEGORÍA 5: CASOS ESPECIALES Y AVANZADO (10 artículos)
+41. Dominios Expirados: Oportunidades y Riesgos
+42. Subastas de Dominios: Cómo Participar
+43. Dominios Tipo "Typosquatting": ¿Legales?
+44. Dominios Parked: Monetización
+45. Transferencia Internacional de Dominios
+46. Dominios con Copyright y Marcas Registradas
+47. Dominios en la Nube y Virtualización
+48. Blockchain y Dominios Descentralizados
+49. Protección contra Robo de Dominio
+50. El Futuro de los Dominios Web
 
-## 7. SEO y dominios
-### 7.1 Importancia del dominio en SEO
-### 7.2 Estrategias SEO para elección de dominio
+---
 
-## 8. Dominios caducados
-### 8.1 ¿Qué hacer con un dominio caducado?
-### 8.2 Oportunidades en dominios caducados
+## 📊 Formato de Cada Artículo
 
-## 9. Seguridad de dominios
-### 9.1 Amenazas comunes
-### 9.2 Medidas de seguridad para dominios
+| Elemento | Detalle |
+|----------|---------|
+| **Palabras** | 450-550 palabras |
+| **Secciones** | 3-4 subsecciones |
+| **Párrafos** | Máximo 150 palabras cada uno |
+| **Imagen** | 1 imagen de dominio público |
+| **Enlaces Internos** | 2-3 artículos relacionados |
+| **SEO** | Palabra clave en título y primeros párrafos |
+| **Formato** | Markdown |
 
-## 10. Dominios y redes sociales
-### 10.1 Integración de dominios con redes sociales
-### 10.2 Estrategias de marketing para dominios
+---
 
-## 11. Casos de estudio
-### 11.1 Éxitos de dominios destacados
-### 11.2 Fallos de dominios inadecuados
+## 🏷️ Etiquetas Principales
 
-## 12. Futuro de los dominios
-### 12.1 Tendencias en el mercado de dominios
-### 12.2 Nuevas tecnologías relacionadas
+- Dominios Web
+- Hosting
+- SEO
+- Branding
+- Técnico
+- Principiantes
+- Avanzado
 
-## 13. Preguntas frecuentes
-### 13.1 FAQ sobre registro de dominios
-### 13.2 FAQ sobre transferencias de dominios
+---
 
-## 14. Recursos adicionales
-### 14.1 Herramientas para gestionar dominios
-### 14.2 Mejores blogs yforos sobre dominios
+## 📅 Propuesta de Calendario de Publicación
 
-[...repetir para completar 50 artículos...]
+- **Mes 1:** Artículos 1-10 (Fundamentos)
+- **Mes 2:** Artículos 11-20 (Elección y Compra)
+- **Mes 3:** Artículos 21-30 (Técnica)
+- **Mes 4:** Artículos 31-40 (Estrategia)
+- **Mes 5:** Artículos 41-50 (Casos Especiales)
+
+Esto permite publicar 2 artículos por semana de forma consistente.
