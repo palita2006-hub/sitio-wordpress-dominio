@@ -1,0 +1,3 @@
+# Política de Privacidad
+
+Contenido de la política de privacidad...
